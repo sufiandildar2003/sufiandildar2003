@@ -1,42 +1,29 @@
-# Hamrah Pakistan – Travel Website (Case Study)
+# Hi, I'm Sufian Dildar 👋
 
-**Live site:** [hamrah-pakistan.vercel.app](https://hamrah-pakistan.vercel.app)
-**Role:** Freelance Full Stack Developer (paid client project)
-**Stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS · Zod · Vitest · built with Claude Code
+**AI-Assisted Full Stack Developer** based in Islamabad, Pakistan. I build production websites for paying clients with **Next.js, React and TypeScript**, and I use **Claude Code** to ship fast without cutting quality. I also build workflow automations with **n8n**.
 
-> The source code belongs to the client and is private. This repo documents the project.
-<img width="1352" height="639" alt="image" src="https://github.com/user-attachments/assets/e4165c5a-9587-4c88-9536-6c1079ba99ba" />
-<img width="1354" height="642" alt="image" src="https://github.com/user-attachments/assets/f6dd78f5-0886-48a4-ae0a-65035ee67ee4" />
-<img width="1351" height="640" alt="image" src="https://github.com/user-attachments/assets/fa96ea66-a3f3-4d3c-b0a4-91bfe0539e25" />
+- 🌐 Shipped live client websites for a U.S. medical billing company and a Pakistan travel company
+- ✅ I care about quality: one recent project has **100+ automated tests** (Vitest) and schema-validated content
+- 🎓 BS Information Technology, Bahria University (2026)
+- 💼 Open to Full Stack, Frontend and AI Automation roles, remote or on-site
 
+## Selected work
 
-## The project
+| Project | What it is | Stack | Live |
+|---|---|---|---|
+| **Trust Medical Billing Services** | Lead-generation website for a U.S. medical billing company: secure contact API, SMS consent capture, HIPAA pages | Next.js 14, TypeScript, Tailwind CSS, Resend | [trustmedicalbillingservices.com](https://www.trustmedicalbillingservices.com) |
+| **Hamrah Pakistan** | 33-page travel website with Urdu right-to-left text, an interactive photo gallery and 100+ automated tests | Next.js 16, React 19, TypeScript, Zod, Vitest | [hamrah-pakistan.vercel.app](https://hamrah-pakistan.vercel.app) |
+| **Barcelona International Cricket Club** | Bilingual (English/Spanish) club website with form automation into Google Sheets | Next.js 16, JavaScript, Google Apps Script | [barcelonacricketclub.com](https://barcelonacricketclub.com) |
 
-A 33-page prerendered website presenting a 15-day small-group journey through northern Pakistan, with destination guides and a photo gallery for international visitors.
+*Client source code is private. See the case-study repos pinned below for details.*
 
-## What I built
+## Tech I use
 
-- **33 prerendered pages** for fast loading and good SEO.
-- **Urdu Nastaliq text** with correct right-to-left handling alongside English.
-- **A drag-to-explore photo gallery** with place filters, fully keyboard-accessible.
-- **100+ automated tests (Vitest)** covering content rules, data integrity, navigation and SEO metadata.
-- **Zod-validated JSON content**, so a bad content edit fails the build instead of breaking the live site.
+**Frontend:** React · Next.js (App Router) · TypeScript · JavaScript · Tailwind CSS · Framer Motion
+**Backend & data:** Next.js API Routes · REST APIs · Zod · Resend · MySQL · Google Sheets
+**AI & automation:** Claude Code · Cursor · n8n · Google Apps Script
+**Testing & tools:** Vitest · Git · GitHub · Vercel · ESLint · Prettier
 
-## Why the tests matter
+## Contact
 
-With 33 pages driven by content files, one small edit could silently break a page, a link or the SEO metadata. The test suite and schema validation catch those problems before deployment, so new pages and changes ship safely.
-
-## How I worked
-
-I used **Claude Code** for AI-assisted development and backed it with automated tests, so the speed of AI never came at the cost of quality.
-
-## Tech stack
-
-| Area | Tools |
-|---|---|
-| Framework | Next.js 16, React 19 |
-| Language | TypeScript |
-| Styling | Tailwind CSS |
-| Content validation | Zod |
-| Testing | Vitest (100+ tests) |
-| Hosting | Vercel |
+📧 sufiandildar2003@gmail.com · 💼 [linkedin.com/in/sufian-dildar](https://www.linkedin.com/in/sufian-dildar)
